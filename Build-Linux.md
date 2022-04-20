@@ -1,9 +1,9 @@
 ### How to install Go on Linux
     All build requirements here for 64-bit only.
 #### Using wget
-    wget https://dl.google.com/go/go1.13.linux-amd64.tar.gz
-    tar -C /usr/local -xzf go1.13.linux-amd64.tar.gz
-    rm go1.13.linux-amd64.tar.gz
+    wget https://dl.google.com/go/go1.17.9.linux-amd64.tar.gz
+    tar -C /usr/local -xzf go1.17.9.linux-amd64.tar.gz
+    rm go1.17.9.linux-amd64.tar.gz
 Add Go to path (alternatively, add to .profile)
     export PATH=$PATH:/usr/local/go/bin
 #### Using apt on Ubuntu18+ e.g. Ubuntu 18, Mint 19
