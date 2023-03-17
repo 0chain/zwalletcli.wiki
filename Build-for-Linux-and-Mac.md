@@ -1,4 +1,4 @@
-### How to install Go on Linux, Mac, Windows
+### How to install Go on Linux, Mac
     https://go.dev/doc/install
 
 #### Using apt on Ubuntu18+ 
@@ -13,7 +13,7 @@
     yum install -y wget
     yum install -y make
     yum install -y g++
-### How to build zwalletcli on Linux
+### How to build zwalletcli on Linux and Mac
     git clone https://github.com/0chain/zwalletcli.git
     cd zwalletcli
     make install
