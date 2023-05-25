@@ -8,7 +8,7 @@ Windows 64bit (tested with Windows 11)
 
 3. Install TDM-GCC for Windows from [here](https://github.com/jmeubank/tdm-gcc/releases/download/v10.3.0-tdm64-2/tdm64-gcc-10.3.0-2.exe).
 
-4. Now to build zwalletcli on Windows. Open Git Bash and clone repo.
+4. Now to build zwalletcli on Windows. Open Git Bash and run following commands:
 ```
 git clone https://github.com/0chain/zwalletcli.git
 cd zwalletcli
