@@ -4,7 +4,7 @@
 
 2. Extract the executable `zwallet.exe` from `zwallet-windows.zip`.
 
-3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file that represents the dStorage network.
+3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file by running the commands below inside Mingw64 shell. Install Mingw64 shell for windows from [here](https://github.com/msys2/msys2-installer/releases/download/2023-05-26/msys2-x86_64-20230526.exe) 
 
 ```
 mkdir $HOME/.zcn
@@ -23,8 +23,7 @@ cp network/config.yaml $HOME/.zcn/config.yaml
 tar -xzf zwallet-linux.tar.gz
 ```
 
-3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file that represents the dStorage network.
-
+3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file by running the commands below inside terminal.
 ```
 mkdir $HOME/.zcn
 cp network/config.yaml $HOME/.zcn/config.yaml
@@ -47,7 +46,7 @@ On successful installation you will see a help section.
 tar -xzf zwallet-macos.tar.gz
 ```
 
-3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file that represents the dStorage network.
+3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file by running the commands below inside terminal.
 
 ```
 mkdir $HOME/.zcn
