@@ -4,7 +4,7 @@
 
 2. Extract the executable `zwallet.exe` from `zwallet-windows.zip`.
 
-3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file by running the commands below inside Mingw64 shell. Install Mingw64 shell for windows from [here](https://github.com/msys2/msys2-installer/releases/download/2023-05-26/msys2-x86_64-20230526.exe) 
+3. Make a .zcn folder and copy [config.yaml](https://github.com/0chain/zwalletcli/blob/staging/network/config.yaml) file by running the commands below inside Mingw64 shell. Install Mingw64 shell for Windows from [here](https://github.com/msys2/msys2-installer/releases/download/2023-05-26/msys2-x86_64-20230526.exe). 
 
 ```
 mkdir $HOME/.zcn
@@ -15,7 +15,7 @@ cp network/config.yaml $HOME/.zcn/config.yaml
 
 ### Linux Installation
 
-1. Download the latest linux zwalletcli archive release from [here.](https://github.com/0chain/zwalletcli/releases/latest)
+1. Download the latest linux zwalletcli archive release from [here](https://github.com/0chain/zwalletcli/releases/latest).
 
 2. Then extract the archive you just downloaded:
 
