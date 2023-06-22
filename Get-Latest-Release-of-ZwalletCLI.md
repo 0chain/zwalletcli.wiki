@@ -35,7 +35,7 @@ cp network/config.yaml $HOME/.zcn/config.yaml
 ./zwallet
 ```
 
-On successful installation you will see a help section:
+On successful installation you will see a help section.
 
 ### macOS Installation
 
