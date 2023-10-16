@@ -30,7 +30,7 @@ make install
 8. Download necessary dll files as zip from [here](https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip). 
 
 9. Unzip and copy dll's to zwalletcli directory. The zwalletcli directory will be available at the following path `
-C:\msys64\home\<windows_username>\zboxcli` if cloned under mingw64 shell.
+C:\msys64\home\<windows_username>\zwalletcli` if cloned under mingw64 shell.
 
 10. Now run the `./zwallet` command under zwalletcli directory and the help list will appear.
 
