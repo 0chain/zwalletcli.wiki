@@ -3,7 +3,7 @@
 
 #### Using apt on Ubuntu18+ 
     sudo apt update
-    sudo apt install build-essentials
+    sudo apt install build-essential
     sudo apt install git
 #### Using yum on RHEL7+ e.g. Centos 7
     yum update -y
