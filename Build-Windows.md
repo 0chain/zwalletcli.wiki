@@ -4,7 +4,10 @@
 Windows 64bit (tested with Windows 11)
 
 1. Installing msys2 from [here](https://github.com/msys2/msys2-installer/releases/download/2023-05-26/msys2-x86_64-20230526.exe).
-2. Open MSYS2 MINGW64 shell.
+2. Open MSYS2 MINGW64 shell. The MINGW64 shell window should look similar to the screenshot below.
+
+![mingw64 shell](https://github.com/0chain/zwalletcli/assets/65766301/c29c9fe3-9647-4163-8315-fbac75a13792)
+
 3. Install the following libraries:
 ```
 pacman -S base-devel git gcc make
@@ -29,12 +32,21 @@ git clone https://github.com/0chain/zwalletcli.git
 ```
 6. Navigate to zwalletcli and run the following command :
 ```
+cd zwallet
 make install
 ```
-7. Download necessary dll files as zip from [here](https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip).
+7. Download necessary dll files as zip from [here](https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip). Unzip and copy dll's to the following path C:\msys64\home<your_windows_username>\zwalletcli (This directory is created when MSYS2 is installed and zwalletcli is cloned under MSYS2 MINGW64 shell).
 ```
 wget https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip
 unzip windows.dll.s.zip
 ```
 
-8.  Now run the `./zwallet` command under zwallet directory and the help list will appear.
+8. Now rename `zwallet` file under zwalletcli directory(C:\msys64\home<your_windows_username>\zwalletcli) to `zwallet.exe`. See the screenshot below for reference:
+
+![zwallet file](https://github.com/0chain/zwalletcli/assets/65766301/f2c59879-6224-4faa-bf27-b71819a397f6)
+
+
+9. Now open Windows Powershell and navigate to zwalletcli directory (C:\msys64\home\<your_windows_username>\zwalletcli) and run the `./zwallet` command and the help list will appear. See the screenshot below for reference:
+
+![zwallet powershell](https://github.com/0chain/zwalletcli/assets/65766301/08e47f28-ff0f-41db-82cb-00a57b492399)
+
