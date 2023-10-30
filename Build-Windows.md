@@ -46,7 +46,7 @@ unzip windows.dll.s.zip
 ![zwallet file](https://github.com/0chain/zwalletcli/assets/65766301/f2c59879-6224-4faa-bf27-b71819a397f6)
 
 
-9. Launch Windows PowerShell and navigate to the zwalletcli directory (typically located at C:\msys64\home<your_windows_username>\zwalletcli). Execute the ./zwallet command to display the comprehensive help list. Refer to the screenshot below for help:
+9. Launch Windows PowerShell and navigate to the zwalletcli directory (typically located at C:\msys64\home<your_windows_username>\zwalletcli). Execute the `./zwallet` command to display the comprehensive help list. Refer to the screenshot below for help:
 
 ![zwallet powershell](https://github.com/0chain/zwalletcli/assets/65766301/08e47f28-ff0f-41db-82cb-00a57b492399)
 
