@@ -18,19 +18,13 @@ curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-
 sudo tar -xzf zwallet-linux.tar.gz --directory /usr/local/bin
 ```
 
-&#x20;3\.  Provide execution privileges to the executable.
-
-```
-chmod +x /usr/local/bin/zwallet
-```
-
-4\.   Navigate to the extracted directory path.&#x20;
+3.   Navigate to the extracted directory path.&#x20;
 
 ```
 cd /usr/local/bin
 ```
 
-5. Run the zwallet executable by using the command below.
+4. Run the zwallet executable by using the command below.
 
 ```
 ./zwallet
@@ -53,14 +47,10 @@ Available Commands:
 Use "zwallet [command] --help" for more information about a command.
 ```
 
-&#x20; 6\. [Configure zwallet network](get-started.md#configure-zwallet-network)
-
-&#x20; 7\. [Create wallet](get-started.md#creating-a-wallet)
-
 ### Windows Installation
 
 1. Download the latest windows zwalletcli archive release from [here](https://github.com/0chain/zwalletcli/releases/latest).
-2. Extract the executable from archive `zwallet-windows.zip`
+2. Extract the executable and dll files from archive `zwallet-windows.zip`
 3. Run the executable `zwallet.exe` in windows command prompt.
 4. On successful installation you will see a help section similar to response below  :&#x20;
 
@@ -96,7 +86,7 @@ curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-
 sudo tar -xzf zwallet-macos.tar.gz --directory /usr/local/bin
 ```
 
-3. &#x20;Provide execution privileges to the executable.
+3. Provide execution privileges to the executable.
 
 ```
 chmod +x /usr/local/bin/zwallet
@@ -128,7 +118,3 @@ Available Commands:
 </code></pre>
 
 **Note:** The above response is shortened for formatting purposes.&#x20;
-
-&#x20; 6\. [Configure zwallet network](get-started.md#configure-zwallet-network)
-
-&#x20; 7\. [Create Wallet](get-started.md#creating-a-wallet)
