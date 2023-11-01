@@ -1,7 +1,7 @@
 
-* [Linux Installation](get-started.md#linux-installation)
-* [macOS Installation](get-started.md#macos-installation)
-* [Windows Installation](get-started.md#windows-installation)
+* [Linux Installation](https://github.com/0chain/zwalletcli/wiki/Install-zwalletcli#linux-installation)
+* [macOS Installation](https://github.com/0chain/zwalletcli/wiki/Install-zwalletcli#macos-installation)
+* [Windows Installation](https://github.com/0chain/zwalletcli/wiki/Install-zwalletcli#windows-installation)
 
 ### Linux Installation
 
