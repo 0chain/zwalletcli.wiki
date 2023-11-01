@@ -82,19 +82,13 @@ curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-
 sudo tar -xzf zwallet-macos.tar.gz --directory /usr/local/bin
 ```
 
-3. Provide execution privileges to the executable.
-
-```
-chmod +x /usr/local/bin/zwallet
-```
-
-4. Navigate to extracted directory path .
+3. Navigate to extracted directory path .
 
 ```
 cd /usr/local/bin
 ```
 
-5. Run the zwallet executable using the command below.
+4. Run the zwallet executable using the command below.
 
 ```
 ./zwallet
