@@ -2,7 +2,6 @@
 * [Linux Installation](get-started.md#linux-installation)
 * [macOS Installation](get-started.md#macos-installation)
 * [Windows Installation](get-started.md#windows-installation)
-* [Building zwalletcli from source ](get-started.md#building-zwallet)
 
 ### Linux Installation
 
@@ -67,10 +66,7 @@ Available Commands:
 
 ```
 
-**Note:** The above response is shortened for formatting purposes. \
-5\. [Configure zwallet network](get-started.md#configure-zwallet-network)
-
-6\. [Create wallet](get-started.md#creating-a-wallet)
+**Note:** The above response is shortened for formatting purposes. 
 
 ### macOS Installation
 
