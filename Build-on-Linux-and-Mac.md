@@ -12,7 +12,7 @@ To properly build components, you must have a Machine setup with the following r
 
 ### Prerequisites
 
-Note: zwallet binaries are designed to function optimally with gcc 11 as the default compiler. Notably, Ubuntu 22 is equipped with gcc 11 by default. However, Ubuntu 20 initially comes with gcc 9. To upgrade the gcc version, execute the following commands:
+**Note:** zwallet binaries are designed to function optimally with gcc 11 as the default compiler. Notably, Ubuntu 22 is equipped with gcc 11 by default. However, Ubuntu 20 initially comes with gcc 9. To upgrade the gcc version, execute the following commands:
 
 ```
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
@@ -25,22 +25,6 @@ sudo apt install gcc-11 g++-11
 
 Installation instructions for Mac, and Linux can be found [here](https://go.dev/doc/install).
 
-#### Build-Essential  (Not Required for Mac )
-
-The build-essential package is required to build and make the Zwallet application. It includes the necessary GCC/g++ compilers and other essential critical libraries and utilities.
-
-Run apt update command to update the packages
-
-```
-sudo apt update
-```
-
-Get Build-essential package
-
-```
-sudo apt-get install build-essential
-```
-
 
 #### Git    (Not Required for Mac)
 
@@ -49,7 +33,6 @@ Git is required to retrieve and clone the Zbox repository. Install Git by using 
 ```
 sudo apt install git
 ```
-
 
 ### Building Zwallet
 
