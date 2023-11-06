@@ -60,6 +60,9 @@ Use "zwallet [command] --help" for more information about a command.
 
 1. Download the latest windows zwalletcli archive release from [here](https://github.com/0chain/zwalletcli/releases/latest).
 2. Extract the executable and dll files from archive `zwallet-windows.zip`
+
+  **Note:** In case the archive release lack the necessary DLL files, kindly download them from [here](https://github.com/0chain/zboxcli/files/11840033/windows.dll.s.zip) and proceed to manually copy and paste these files into the extracted executable directory path.
+
 3. Run the executable `zwallet.exe` in windows command prompt.
 4. On successful installation you will see a help section similar to response below  :&#x20;
 
