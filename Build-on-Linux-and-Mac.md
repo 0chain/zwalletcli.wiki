@@ -12,7 +12,14 @@ To properly build components, you must have a Machine setup with the following r
 
 ### Prerequisites
 
-Installing and running the Zwallet requires deployment-specific dependencies to be preinstalled‌.
+Note: zwallet binaries are designed to function optimally with gcc 11 as the default compiler. Notably, Ubuntu 22 is equipped with gcc 11 by default. However, Ubuntu 20 initially comes with gcc 9. To upgrade the gcc version, execute the following commands:
+
+```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt update
+sudo apt install build-essential
+sudo apt install gcc-11 g++-11
+```
 
 #### Go Binaries
 
