@@ -18,7 +18,7 @@ sudo apt install gcc-11 g++-11
 1. Open terminal and download the latest linux zwalletcli archive release[.](https://github.com/0chain/zwalletcli/releases/latest)
 
 ```
-curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-macos.tar.gz
+curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-linux.tar.gz
 ```
 
 2. Extract the downloaded archive to a specified directory using the command below.
