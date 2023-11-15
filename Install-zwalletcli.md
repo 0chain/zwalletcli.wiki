@@ -15,13 +15,9 @@ sudo apt install build-essential
 sudo apt install gcc-11 g++-11
 ```
 
-1. Open terminal and download the latest linux zwalletcli archive release[.](https://github.com/0chain/zwalletcli/releases/latest)
+1. Download the latest linux zwalletcli archive release from [here](https://github.com/0chain/zwalletcli/releases/latest).
 
-```
-curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-linux.tar.gz
-```
-
-2. Extract the downloaded archive to a specified directory using the command below.
+2. Open terminal and extract the downloaded archive to a specified directory using the command below.
 
 ```
 sudo tar -xzf zwallet-linux.tar.gz --directory /usr/local/bin
@@ -43,7 +39,7 @@ On successful installation you will see a help section:
 
 ```
 Use Zwallet to store, send and execute smart contract on 0Chain platform.
-                        Complete documentation is available at https://0chain.net
+                      
 
 Usage:
   zwallet [command]
@@ -83,13 +79,9 @@ Available Commands:
 
 ### macOS Installation
 
-1. Open terminal and download the latest mac zwalletcli archive release[.](https://github.com/0chain/zwalletcli/releases/latest)
+1. Download the latest mac zwalletcli archive release from [here](https://github.com/0chain/zwalletcli/releases/latest).
 
-```
-curl -LO https://github.com/0chain/zwalletcli/releases/download/v1.10.0/zwallet-macos.tar.gz
-```
-
-2. Extract the downloaded archive to a specified directory using the command below:
+2. Open terminal and extract the downloaded archive to a specified directory using the command below:
 
 ```
 sudo tar -xzf zwallet-macos.tar.gz --directory /usr/local/bin
